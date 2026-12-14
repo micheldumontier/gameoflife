@@ -36,3 +36,7 @@ The app runs Flask's development server in debug mode, so it is meant for local 
 | `static/css/style.css` | Styling |
 
 Cells outside the grid count as dead (the grid does not wrap around).
+
+## License
+
+[MIT](LICENSE)
